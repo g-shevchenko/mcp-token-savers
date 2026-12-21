@@ -20,9 +20,9 @@
     "@modelcontextprotocol/sdk": "^1.32.2"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
-    "playwright": "^1.65.1",
-    "typescript": "^7.0.2"
+    "@types/node": "^26.6.12",
+    "playwright": "^1.66.1",
+    "typescript": "^7.1.2"
   },
   "keywords": [
     "mcp",
